@@ -11,10 +11,6 @@ spec:
     from:
       kind: DockerImage
       name: quay.io/konveyor/tackle2-addon-analyzer:latest
-  - name: mta-analyzer-lsp-rhel9
-    from:
-      kind: DockerImage
-      name: quay.io/konveyor/analyzer-lsp:latest
   - name: mta-cli-rhel9
     from:
       kind: DockerImage
@@ -39,10 +35,6 @@ spec:
     from:
       kind: DockerImage
       name: quay.io/konveyor/java-external-provider:latest
-  - name: mta-jdtls-server-base-rhel9
-    from:
-      kind: DockerImage
-      name: quay.io/konveyor/jdtls-server-base:latest
   - name: mta-nodejs-external-provider-rhel9
     from:
       kind: DockerImage
@@ -59,10 +51,6 @@ spec:
     from:
       kind: DockerImage
       name: quay.io/konveyor/kai-solution-server:latest
-  - name: mta-static-report-rhel9
-    from:
-      kind: DockerImage
-      name: quay.io/konveyor/static-report:latest
   - name: mta-ui-rhel9
     from:
       kind: DockerImage
